@@ -1,0 +1,6 @@
+*.md text eol=lf
+*.json text eol=lf
+# Preserve the exact optimizer output bytes covered by the published SHA-256.
+data/per_clip_poses.json -text
+*.jpg binary
+*.pdf binary

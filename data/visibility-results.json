@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "optimizer": "camera_pilot/replay/build_per_clip_poses.py",
+    "optimizerSha256": "f4f0d1ee65ef6b8d1c679707a1e0d42c8b0871d7f7d71f544b67973439a5fdaa",
+    "rankedOutput": "camera_pilot/replay/per_clip_poses.json",
+    "rankedOutputSha256": "c90990042833ae2b9e33914346db38f75817fd58281729be0aa08f77fa505d6d"
+  },
+  "units": {
+    "position": "metres [right, forward, height above ground] in the local frame of each original camera",
+    "angles": "degrees, yaw positive right of local reference, pitch positive down",
+    "areas": "fractions of full projected silhouette (0 to 1)",
+    "gainsPp": "percentage points computed from unrounded area fractions"
+  },
+  "method": {
+    "selection": "Independently maximize class-balanced mean visible silhouette fraction per video among poses whose frame contains every specified landmark. Observations are equally weighted within each class; pedestrian and motor vehicle means each weigh 0.5.",
+    "model": "Flat ground, pinhole projection, pedestrian cylinders, oriented vehicle boxes. Nearest projected surface owns the visible pixel.",
+    "scoreDefinition": "Per observed body, visible area divided by its fully projected silhouette area from that pose. Occlusion loss covers inter-body overlap; crop loss covers out-of-frame area. No in-frame support yields zero visibility and is recorded separately.",
+    "proxyDetectionHz": 4,
+    "detector": "Ultralytics YOLO11s COCO",
+    "trackingClasses": [
+      "person",
+      "car",
+      "bus",
+      "truck",
+      "motorcycle",
+      "bicycle"
+    ],
+    "detectionMinConfidence": 0.25,
+    "scoredClasses": {
+      "person": [
+        "person"
+      ],
+      "vehicle": [
+        "car",
+        "bus",
+        "truck"
+      ]
+    },
+    "scoreMinConfidence": 0.35,
+    "scoringFootpointForwardRangeMExclusive": [
+      3,
+      42
+    ],
+    "primarySample": "Every 5 s from the site's stable start, plus annotated stable event times, with no empty instants counted.",
+    "shiftedSample": "5 s grid shifted by 2.5 s from the site's stable start, without added event times.",
+    "searchGrid": {
+      "yawRightDeg": [
+        -6,
+        0,
+        6
+      ],
+      "pitchDownDeg": [
+        3,
+        7,
+        11
+      ],
+      "includeOriginalTarget": true,
+      "rasterPx": [
+        384,
+        216
+      ],
+      "classWeights": {
+        "person": 0.5,
+        "vehicle": 0.5
+      }
+    },
+    "scope": "Estimated visibility for modeled targets and crop. Detection boxes and body observations can repeat across time. Static occluders, completely undetected targets and field performance are outside the score."
+  },
+  "clips": {
+    "008": {
+      "file": "GX010008.MP4",
+      "sceneNameZh": "消防栓旁的双斑马线",
+      "referenceSec": 302.4,
+      "sourceVideoFrames": 19436,
+      "durationSec": 648.5145,
+      "sourceFps": 29.97002997,
+      "proxyDimensionsPx": [
+        768,
+        432
+      ],
+      "fullVideoDetectionSamples": 2595,
+      "fullVideoDetectionBoxes": 31428,
+      "stableStartSec": 24,
+      "primaryScoringInstants": 126,
+      "shiftedScoringInstants": 125,
+      "primaryBodyObservations": {
+        "person": 856,
+        "vehicle": 154
+      },
+      "landmarkCount": 8,
+      "searchedMountCount": 8,
+      "searchedPoseCount": 80,
+      "eligiblePoseCount": 62,
+      "baseline": {
+        "id": "baseline",
+        "mountId": "baseline",
+        "position": [
+          0,
+          0,
+          1.65
+        ],
+        "yawRightDeg": 0.0,
+        "pitchDownDeg": 2.833828067199065,
+        "hfovDeg": 90.0,
+        "covered": 8,
+        "rank": 39,
+        "score": 0.8595536701865985,
+        "person": 0.9390123593079843,
+        "vehicle": 0.7800949810652127,
+        "modelOcclusionLoss": 0.10578082121627605,
+        "cropLoss": 0.03466550859712578,
+        "zeroSupportLoss": 0.0
+      },
+      "recommended": {
+        "id": "back_raise",
+        "mountId": "back_raise",
+        "position": [
+          0,
+          -1.5,
+          2.6
+        ],
+        "yawRightDeg": 0.0,
+        "pitchDownDeg": 6.5245896064380675,
+        "hfovDeg": 90.0,
+        "covered": 8,
+        "rank": 1,
+        "score": 0.9331895096330318,
+        "person": 0.9663038036879974,
+        "vehicle": 0.9000752155780661,
+        "modelOcclusionLoss": 0.05587396975532717,
+        "cropLoss": 0.010936520611640826,
+        "zeroSupportLoss": 0.0
+      },
+      "gainsPp": {
+        "visibleArea": 7.363583944643337,
+        "reducedBodyOcclusion": 4.990685146094888,
+        "reducedCrop": 2.372898798548495
+      },
+      "shiftedGridCheck": {
+        "offsetSec": 2.5,
+        "winner": "back_raise_yaw0_pitch7",
+        "winnerScore": 0.9415716063313578,
+        "baselineScore": 0.8702357739027393,
+        "originalPickScore": 0.9411813047345803,
+        "originalPickRank": 3,
+        "winnerPitchDownDeg": 7,
+        "gapToShiftedWinnerPp": 0.03903015967775536
+      },
+      "higherResolutionCheck": {
+        "rasterPx": [
+          768,
+          432
+        ],
+        "finalists": [
+          {
+            "id": "back_raise_yaw0_pitch11",
+            "score": 0.9334788754643379
+          },
+          {
+            "id": "back_raise_yaw0_pitch7",
+            "score": 0.9333590516571595
+          },
+          {
+            "id": "back_raise",
+            "score": 0.9330670100705829
+          }
+        ]
+      }
+    },
+    "011": {
+      "file": "GX010011.MP4",
+      "sceneNameZh": "触觉铺装坡道与宽路口",
+      "referenceSec": 316.0,
+      "sourceVideoFrames": 18838,
+      "durationSec": 628.5613,
+      "sourceFps": 29.97002997,
+      "proxyDimensionsPx": [
+        768,
+        432
+      ],
+      "fullVideoDetectionSamples": 2516,
+      "fullVideoDetectionBoxes": 31112,
+      "stableStartSec": 24,
+      "primaryScoringInstants": 121,
+      "shiftedScoringInstants": 121,
+      "primaryBodyObservations": {
+        "person": 917,
+        "vehicle": 270
+      },
+      "landmarkCount": 6,
+      "searchedMountCount": 6,
+      "searchedPoseCount": 60,
+      "eligiblePoseCount": 57,
+      "baseline": {
+        "id": "baseline",
+        "mountId": "baseline",
+        "position": [
+          0,
+          0,
+          1.65
+        ],
+        "yawRightDeg": 0.0,
+        "pitchDownDeg": 2.5765718302688296,
+        "hfovDeg": 90.0,
+        "covered": 6,
+        "rank": 38,
+        "score": 0.7653126242015547,
+        "person": 0.8427089754457463,
+        "vehicle": 0.687916272957363,
+        "modelOcclusionLoss": 0.17345427167015526,
+        "cropLoss": 0.061233104128289945,
+        "zeroSupportLoss": 0.0
+      },
+      "recommended": {
+        "id": "back_raise",
+        "mountId": "back_raise",
+        "position": [
+          0,
+          -1.5,
+          2.6
+        ],
+        "yawRightDeg": 0.0,
+        "pitchDownDeg": 6.29826460357516,
+        "hfovDeg": 90.0,
+        "covered": 6,
+        "rank": 1,
+        "score": 0.8379579601588285,
+        "person": 0.8742977145997644,
+        "vehicle": 0.8016182057178927,
+        "modelOcclusionLoss": 0.14876692744939374,
+        "cropLoss": 0.013275112391777862,
+        "zeroSupportLoss": 0.0
+      },
+      "gainsPp": {
+        "visibleArea": 7.264533595727385,
+        "reducedBodyOcclusion": 2.4687344220761522,
+        "reducedCrop": 4.795799173651208
+      },
+      "shiftedGridCheck": {
+        "offsetSec": 2.5,
+        "winner": "back_raise_yaw0_pitch11",
+        "winnerScore": 0.8257519317362985,
+        "baselineScore": 0.7634805514606655,
+        "originalPickScore": 0.8257043047953334,
+        "originalPickRank": 2,
+        "winnerPitchDownDeg": 11,
+        "gapToShiftedWinnerPp": 0.0047626940965050935
+      },
+      "higherResolutionCheck": {
+        "rasterPx": [
+          768,
+          432
+        ],
+        "finalists": [
+          {
+            "id": "back_raise_yaw0_pitch7",
+            "score": 0.8376339388799026
+          },
+          {
+            "id": "back_raise_yaw0_pitch11",
+            "score": 0.8375353146653077
+          },
+          {
+            "id": "back_raise",
+            "score": 0.8374402117952555
+          }
+        ]
+      }
+    },
+    "013": {
+      "file": "GX010013.MP4",
+      "sceneNameZh": "双轨弯道与交叉车道",
+      "referenceSec": 7.5,
+      "sourceVideoFrames": 18694,
+      "durationSec": 623.7565,
+      "sourceFps": 29.97002997,
+      "proxyDimensionsPx": [
+        768,
+        432
+      ],
+      "fullVideoDetectionSamples": 2496,
+      "fullVideoDetectionBoxes": 19334,
+      "stableStartSec": 0,
+      "primaryScoringInstants": 128,
+      "shiftedScoringInstants": 125,
+      "primaryBodyObservations": {
+        "person": 395,
+        "vehicle": 313
+      },
+      "landmarkCount": 7,
+      "searchedMountCount": 6,
+      "searchedPoseCount": 60,
+      "eligiblePoseCount": 50,
+      "baseline": {
+        "id": "baseline",
+        "mountId": "baseline",
+        "position": [
+          0,
+          0,
+          1.65
+        ],
+        "yawRightDeg": 0.0,
+        "pitchDownDeg": 2.254856496925439,
+        "hfovDeg": 90.0,
+        "covered": 7,
+        "rank": 30,
+        "score": 0.8717391720377283,
+        "person": 0.923623191585282,
+        "vehicle": 0.8198551524901746,
+        "modelOcclusionLoss": 0.12053019638905596,
+        "cropLoss": 0.007730631573216162,
+        "zeroSupportLoss": 0.0
+      },
+      "recommended": {
+        "id": "right_back_raise",
+        "mountId": "right_back_raise",
+        "position": [
+          1.25,
+          -1.5,
+          2.6
+        ],
+        "yawRightDeg": -5.290081205371269,
+        "pitchDownDeg": 5.989647846126662,
+        "hfovDeg": 90.0,
+        "covered": 7,
+        "rank": 1,
+        "score": 0.9044695396973432,
+        "person": 0.9519907455781031,
+        "vehicle": 0.8569483338165832,
+        "modelOcclusionLoss": 0.0942828128819796,
+        "cropLoss": 0.00124764742067737,
+        "zeroSupportLoss": 0.0
+      },
+      "gainsPp": {
+        "visibleArea": 3.27303676596149,
+        "reducedBodyOcclusion": 2.6247383507076365,
+        "reducedCrop": 0.6482984152538792
+      },
+      "shiftedGridCheck": {
+        "offsetSec": 2.5,
+        "winner": "right_back_raise",
+        "winnerScore": 0.9056430779822336,
+        "baselineScore": 0.869921959529058,
+        "originalPickScore": 0.9056430779822336,
+        "originalPickRank": 1,
+        "winnerPitchDownDeg": 5.989647846126662,
+        "gapToShiftedWinnerPp": 0.0
+      },
+      "higherResolutionCheck": {
+        "rasterPx": [
+          768,
+          432
+        ],
+        "finalists": [
+          {
+            "id": "right_back_raise",
+            "score": 0.9044466999198917
+          },
+          {
+            "id": "right_back_raise_yaw-6_pitch11",
+            "score": 0.903798505710706
+          },
+          {
+            "id": "back_raise_yaw0_pitch7",
+            "score": 0.90374598341341
+          }
+        ]
+      }
+    },
+    "014": {
+      "file": "GX010014.MP4",
+      "sceneNameZh": "银色厢式车经过的双斑马线",
+      "referenceSec": 66.0,
+      "sourceVideoFrames": 18703,
+      "durationSec": 624.0568,
+      "sourceFps": 29.97002997,
+      "proxyDimensionsPx": [
+        768,
+        432
+      ],
+      "fullVideoDetectionSamples": 2498,
+      "fullVideoDetectionBoxes": 21890,
+      "stableStartSec": 0,
+      "primaryScoringInstants": 128,
+      "shiftedScoringInstants": 125,
+      "primaryBodyObservations": {
+        "person": 615,
+        "vehicle": 184
+      },
+      "landmarkCount": 8,
+      "searchedMountCount": 12,
+      "searchedPoseCount": 120,
+      "eligiblePoseCount": 100,
+      "baseline": {
+        "id": "baseline",
+        "mountId": "baseline",
+        "position": [
+          0.0,
+          0.0,
+          1.65
+        ],
+        "yawRightDeg": 0.0,
+        "pitchDownDeg": 1.7899106082460694,
+        "hfovDeg": 90.0,
+        "covered": 8,
+        "rank": 74,
+        "score": 0.8661770028178902,
+        "person": 0.9380508982825357,
+        "vehicle": 0.7943031073532447,
+        "modelOcclusionLoss": 0.09778671550849993,
+        "cropLoss": 0.03603628167360967,
+        "zeroSupportLoss": 0.0
+      },
+      "recommended": {
+        "id": "back_raised_yaw0_pitch11",
+        "mountId": "back_raised",
+        "position": [
+          0.0,
+          -2.0,
+          2.8
+        ],
+        "yawRightDeg": 0,
+        "pitchDownDeg": 11,
+        "hfovDeg": 90.0,
+        "covered": 8,
+        "rank": 1,
+        "score": 0.9415615725079762,
+        "person": 0.966826817582651,
+        "vehicle": 0.9162963274333016,
+        "modelOcclusionLoss": 0.05166183990528783,
+        "cropLoss": 0.006776587586735744,
+        "zeroSupportLoss": 0.0
+      },
+      "gainsPp": {
+        "visibleArea": 7.5384569690086,
+        "reducedBodyOcclusion": 4.61248756032121,
+        "reducedCrop": 2.9259694086873926
+      },
+      "shiftedGridCheck": {
+        "offsetSec": 2.5,
+        "winner": "back_raised_yaw0_pitch11",
+        "winnerScore": 0.9531275844013795,
+        "baselineScore": 0.8789605159654863,
+        "originalPickScore": 0.9531275844013795,
+        "originalPickRank": 1,
+        "winnerPitchDownDeg": 11,
+        "gapToShiftedWinnerPp": 0.0
+      },
+      "higherResolutionCheck": {
+        "rasterPx": [
+          768,
+          432
+        ],
+        "finalists": [
+          {
+            "id": "back_raised_yaw0_pitch11",
+            "score": 0.9409358641028013
+          },
+          {
+            "id": "back_raised_yaw0_pitch7",
+            "score": 0.9406102381030641
+          },
+          {
+            "id": "back_raised",
+            "score": 0.9405018756971228
+          }
+        ]
+      }
+    }
+  }
+}
