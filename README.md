@@ -4,7 +4,7 @@
 
 **第一轮试拍建议**是将 008 和 011 各自后移 1.5 米并架高至 2.6 米。013 还需右移 1.25 米，向左回瞄。014 后移 2 米并架高至 2.8 米。模型中，人车互挡损失减少最多的是 008（4.99 个百分点），整体可见面积提升最多的是 014（7.54 个百分点）。实际效果待同场试拍验证。
 
-[下载中文 PDF 报告](./report.pdf) · [查看逐段评分与复核数据](./data/visibility-results.json) · [查看全部候选机位排名](./data/per_clip_poses.json)
+[下载中文 PDF 报告](./report.pdf) · [下载计算方法说明（Word，含逐像素算例）](https://raw.githubusercontent.com/wuxiyang1996/umd-gopro-camera-placement-report/main/camera-placement-methods.docx) · [查看逐段评分与复核数据](./data/visibility-results.json) · [查看全部候选机位排名](./data/per_clip_poses.json)
 
 ## 四处机位怎么架
 
