@@ -1,0 +1,4171 @@
+{
+  "schemaVersion": 1,
+  "sites": {
+    "008": {
+      "source": "GX010008.MP4",
+      "sampleCounts": {
+        "screen": {
+          "instants": 28,
+          "person": 179,
+          "vehicle": 33
+        },
+        "primary": {
+          "instants": 126,
+          "person": 856,
+          "vehicle": 154
+        },
+        "fresh": {
+          "instants": 124,
+          "person": 868,
+          "vehicle": 141
+        },
+        "previousShift": {
+          "instants": 125,
+          "person": 876,
+          "vehicle": 140
+        }
+      },
+      "oldWinnerId": "back_raise",
+      "previousMountBounds": {
+        "minimum": [
+          -1.25,
+          -1.5,
+          1.65
+        ],
+        "maximum": [
+          1.25,
+          0.0,
+          2.6
+        ]
+      },
+      "landmarkCount": 8,
+      "stages": {
+        "mountScreen": {
+          "positions": 48,
+          "tested": 95,
+          "eligible": 95
+        },
+        "angleScreen": {
+          "shortlistedMounts": 10,
+          "cumulativeTested": 460,
+          "cumulativeEligible": 460
+        },
+        "fullPrimary": {
+          "poses": 29,
+          "inside": 15
+        }
+      },
+      "choices": {
+        "previous": {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.5245896064380675,
+          "target": [
+            0.0,
+            10.5,
+            1.2275555555555555
+          ],
+          "hfovDeg": 90.0,
+          "covered": 8,
+          "metrics": {
+            "primary": {
+              "score": 0.9331895096330318,
+              "person": 0.9663038036879974,
+              "vehicle": 0.9000752155780661,
+              "modelOcclusionLoss": 0.05587396975532717,
+              "cropLoss": 0.010936520611640826,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.940985735972151,
+              "person": 0.9659132018466259,
+              "vehicle": 0.9160582700976762,
+              "modelOcclusionLoss": 0.046715850515797505,
+              "cropLoss": 0.012298413512051356,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.9411813047345803,
+              "person": 0.976298382950967,
+              "vehicle": 0.9060642265181935,
+              "modelOcclusionLoss": 0.0480313187558556,
+              "cropLoss": 0.010787376509563887,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.9330670100705829,
+              "person": 0.9661374684594228,
+              "vehicle": 0.899996551681743,
+              "modelOcclusionLoss": 0.05597766185097168,
+              "cropLoss": 0.010955328078445395,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "fresh": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "double": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            }
+          }
+        },
+        "withinPreviousBounds": {
+          "position": [
+            -0.5,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            -0.0812060395699884,
+            10.492689924229149,
+            1.2327727003802542
+          ],
+          "hfovDeg": 90.0,
+          "covered": 8,
+          "metrics": {
+            "primary": {
+              "score": 0.9360080527413083,
+              "person": 0.9644303785834702,
+              "vehicle": 0.9075857268991463,
+              "modelOcclusionLoss": 0.05476986882786965,
+              "cropLoss": 0.009222078430822102,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.9423215819394744,
+              "person": 0.9650084937876411,
+              "vehicle": 0.9196346700913075,
+              "modelOcclusionLoss": 0.044970820378312404,
+              "cropLoss": 0.012707597682213242,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.943864110974691,
+              "person": 0.9753936794354344,
+              "vehicle": 0.9123345425139477,
+              "modelOcclusionLoss": 0.047398015531027134,
+              "cropLoss": 0.008737873494281567,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.9358124217246597,
+              "person": 0.9643896800923106,
+              "vehicle": 0.9072351633570089,
+              "modelOcclusionLoss": 0.054931728564564616,
+              "cropLoss": 0.009255849710775829,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.281854310827645,
+              "occlusionReductionPp": 0.11041009274575242,
+              "cropReductionPp": 0.17144421808187246
+            },
+            "fresh": {
+              "visibilityGainPp": 0.13358459673233902,
+              "occlusionReductionPp": 0.17450301374851013,
+              "cropReductionPp": -0.040918417016188625
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.26828062401107466,
+              "occlusionReductionPp": 0.06333032248284631,
+              "cropReductionPp": 0.204950301528232
+            },
+            "double": {
+              "visibilityGainPp": 0.27454116540768236,
+              "occlusionReductionPp": 0.10459332864070636,
+              "cropReductionPp": 0.16994783676695657
+            }
+          }
+        },
+        "bestAdded": {
+          "position": [
+            -0.5,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.5,
+          "target": [
+            -0.0812060395699884,
+            9.992689924229149,
+            1.32017002895125
+          ],
+          "hfovDeg": 90.0,
+          "covered": 8,
+          "metrics": {
+            "primary": {
+              "score": 0.9468960182797248,
+              "person": 0.9683193908872907,
+              "vehicle": 0.925472645672159,
+              "modelOcclusionLoss": 0.04937531794267733,
+              "cropLoss": 0.0037286637775979002,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.9520583431197076,
+              "person": 0.9691564916469325,
+              "vehicle": 0.9349601945924826,
+              "modelOcclusionLoss": 0.040895260907165866,
+              "cropLoss": 0.00704639597312672,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.9532890266576162,
+              "person": 0.9751924257381681,
+              "vehicle": 0.9313856275770641,
+              "modelOcclusionLoss": 0.04307460979414256,
+              "cropLoss": 0.0036363635482414575,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.9462155102677013,
+              "person": 0.9679440209299249,
+              "vehicle": 0.9244869996054778,
+              "modelOcclusionLoss": 0.05006509194466363,
+              "cropLoss": 0.0037193977876348715,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 1.3706508646692983,
+              "occlusionReductionPp": 0.6498651812649845,
+              "cropReductionPp": 0.7207856834042926
+            },
+            "fresh": {
+              "visibilityGainPp": 1.1072607147556646,
+              "occlusionReductionPp": 0.5820589608631639,
+              "cropReductionPp": 0.5252017538924635
+            },
+            "previousShift": {
+              "visibilityGainPp": 1.2107721923035886,
+              "occlusionReductionPp": 0.495670896171304,
+              "cropReductionPp": 0.7151012961322429
+            },
+            "double": {
+              "visibilityGainPp": 1.314850019711844,
+              "occlusionReductionPp": 0.591256990630805,
+              "cropReductionPp": 0.7235930290810523
+            }
+          }
+        }
+      },
+      "bestOfBothRegions": "bestAdded",
+      "fullPrimaryFinalists": [
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.5,
+          "target": [
+            -0.0812060395699884,
+            9.992689924229149,
+            1.32017002895125
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9736210595045349,
+          "primary": {
+            "score": 0.9468960182797248,
+            "person": 0.9683193908872907,
+            "vehicle": 0.925472645672159,
+            "modelOcclusionLoss": 0.04937531794267733,
+            "cropLoss": 0.0037286637775979002,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 13.0,
+          "target": [
+            -0.0812060395699884,
+            9.992689924229149,
+            0.12958170649324252
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9739490936566312,
+          "primary": {
+            "score": 0.9468355013033706,
+            "person": 0.9678785325327367,
+            "vehicle": 0.9257924700740044,
+            "modelOcclusionLoss": 0.04955357453188993,
+            "cropLoss": 0.003610924164739352,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 2.0454084888872277,
+          "pitchDownDeg": 7.498753470894987,
+          "target": [
+            -0.07170163385105016,
+            9.992354252170594,
+            1.3204356256426732
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9739086316294336,
+          "primary": {
+            "score": 0.9466748123073792,
+            "person": 0.9681046687626983,
+            "vehicle": 0.9252449558520599,
+            "modelOcclusionLoss": 0.049602178104206626,
+            "cropLoss": 0.0037230095884142537,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            -0.0812060395699884,
+            9.992689924229149,
+            1.4265852691651446
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.973723723603871,
+          "primary": {
+            "score": 0.9461822763425718,
+            "person": 0.9680784725266428,
+            "vehicle": 0.9242860801585007,
+            "modelOcclusionLoss": 0.05005944272668909,
+            "cropLoss": 0.0037582809307392705,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            -0.0812060395699884,
+            9.992689924229149,
+            1.532772700380254
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9738557931823305,
+          "primary": {
+            "score": 0.945902914222575,
+            "person": 0.9678865922034651,
+            "vehicle": 0.923919236241685,
+            "modelOcclusionLoss": 0.05027337223818315,
+            "cropLoss": 0.003823713539241947,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 5.0,
+          "target": [
+            -0.0812060395699884,
+            9.992689924229149,
+            1.8501360376889118
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9738873975345599,
+          "primary": {
+            "score": 0.945645321872809,
+            "person": 0.9678494117567784,
+            "vehicle": 0.9234412319888397,
+            "modelOcclusionLoss": 0.050293197852087926,
+            "cropLoss": 0.004061480275103171,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.75,
+            2.9
+          ],
+          "yawRightDeg": 2.0825652797308845,
+          "pitchDownDeg": 7.633324566018824,
+          "target": [
+            -0.06392458271428414,
+            10.242073975357185,
+            1.29175386105028
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9738292229939935,
+          "primary": {
+            "score": 0.9450946153990804,
+            "person": 0.969889832151086,
+            "vehicle": 0.9202993986470747,
+            "modelOcclusionLoss": 0.04910159318506331,
+            "cropLoss": 0.005803791415856357,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.75,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            -0.0812060395699884,
+            10.242689924229149,
+            1.4265852691651446
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9736172945828091,
+          "primary": {
+            "score": 0.945064627661967,
+            "person": 0.969165862639786,
+            "vehicle": 0.9209633926841481,
+            "modelOcclusionLoss": 0.04904423619872166,
+            "cropLoss": 0.005891136139311369,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.75,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 13.0,
+          "target": [
+            -0.0812060395699884,
+            10.242689924229149,
+            0.12958170649324252
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9737355601859973,
+          "primary": {
+            "score": 0.9448675127518384,
+            "person": 0.9684955693439423,
+            "vehicle": 0.9212394561597345,
+            "modelOcclusionLoss": 0.049063459449350505,
+            "cropLoss": 0.006069027798811084,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.75,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            -0.0812060395699884,
+            10.242689924229149,
+            1.532772700380254
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9739587873896275,
+          "primary": {
+            "score": 0.9444156648403297,
+            "person": 0.9688785068412573,
+            "vehicle": 0.9199528228394019,
+            "modelOcclusionLoss": 0.049594926224234295,
+            "cropLoss": 0.005989408935435931,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            -0.0812060395699884,
+            10.492689924229149,
+            0.5674362903473784
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.973738638450482,
+          "primary": {
+            "score": 0.9431196804563883,
+            "person": 0.9696152085919633,
+            "vehicle": 0.9166241523208133,
+            "modelOcclusionLoss": 0.048182435811290114,
+            "cropLoss": 0.008697883732321917,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.9
+          ],
+          "yawRightDeg": 2.1210963966614536,
+          "pitchDownDeg": 7.772780282255347,
+          "target": [
+            -0.05586007388143688,
+            10.491778005201205,
+            1.2620119524747393
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9739407755263332,
+          "primary": {
+            "score": 0.9429705200692091,
+            "person": 0.9692301586232102,
+            "vehicle": 0.9167108815152081,
+            "modelOcclusionLoss": 0.04832461977097794,
+            "cropLoss": 0.008704860159813215,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.25,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            -0.0812060395699884,
+            10.742689924229149,
+            0.5674362903473784
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9724835875162755,
+          "primary": {
+            "score": 0.9405956859477453,
+            "person": 0.9690147484427697,
+            "vehicle": 0.9121766234527209,
+            "modelOcclusionLoss": 0.04722108583298111,
+            "cropLoss": 0.012183228219273827,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.75
+          ],
+          "yawRightDeg": 2.1210963966614536,
+          "pitchDownDeg": 7.147327447363024,
+          "target": [
+            -0.05586007388143688,
+            10.491778005201205,
+            1.245253930310308
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9727635546174653,
+          "primary": {
+            "score": 0.9393281886795639,
+            "person": 0.9670199162857198,
+            "vehicle": 0.911636461073408,
+            "modelOcclusionLoss": 0.05163614638533326,
+            "cropLoss": 0.009035664935102805,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            -0.0812060395699884,
+            10.492689924229149,
+            1.2327727003802542
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9679645887035744,
+          "primary": {
+            "score": 0.9360080527413083,
+            "person": 0.9644303785834702,
+            "vehicle": 0.9075857268991463,
+            "modelOcclusionLoss": 0.05476986882786965,
+            "cropLoss": 0.009222078430822102,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            -0.0812060395699884,
+            10.492689924229149,
+            1.1265852691651448
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9680971269798226,
+          "primary": {
+            "score": 0.9359870497223812,
+            "person": 0.9647725906490053,
+            "vehicle": 0.9072015087957571,
+            "modelOcclusionLoss": 0.0548221087603856,
+            "cropLoss": 0.009190841517233131,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.1210963966614536,
+          "pitchDownDeg": 6.5201576859344055,
+          "target": [
+            -0.05586007388143688,
+            10.491778005201205,
+            1.228495908145877
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9701854681542947,
+          "primary": {
+            "score": 0.9356795443627983,
+            "person": 0.9638593711401608,
+            "vehicle": 0.9074997175854359,
+            "modelOcclusionLoss": 0.054979626206935805,
+            "cropLoss": 0.009340829430265788,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            -0.0812060395699884,
+            10.492689924229149,
+            0.2674362903473786
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9689920612771916,
+          "primary": {
+            "score": 0.93529080769914,
+            "person": 0.9636625198590836,
+            "vehicle": 0.9069190955391963,
+            "modelOcclusionLoss": 0.0550818780777267,
+            "cropLoss": 0.009627314223133059,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.25,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            -0.0812060395699884,
+            10.742689924229149,
+            1.1265852691651448
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9670951287104965,
+          "primary": {
+            "score": 0.9340962788847011,
+            "person": 0.9646106335553019,
+            "vehicle": 0.9035819242141003,
+            "modelOcclusionLoss": 0.053326007379665905,
+            "cropLoss": 0.012577713735633145,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            -0.5,
+            10.5,
+            1.2327727003802542
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9671391764360335,
+          "primary": {
+            "score": 0.933778609684786,
+            "person": 0.9650082748175872,
+            "vehicle": 0.9025489445519849,
+            "modelOcclusionLoss": 0.054269663511833904,
+            "cropLoss": 0.011951726803379777,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.5245896064380675,
+          "target": [
+            -0.5,
+            10.5,
+            1.2275555555555555
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9670534730848962,
+          "primary": {
+            "score": 0.9335594238819096,
+            "person": 0.9649380841791227,
+            "vehicle": 0.9021807635846966,
+            "modelOcclusionLoss": 0.05447833296700269,
+            "cropLoss": 0.011962243151087503,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.25,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.5,
+          "target": [
+            -0.0812060395699884,
+            10.742689924229149,
+            1.02017002895125
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9674372042181267,
+          "primary": {
+            "score": 0.9332570447044664,
+            "person": 0.9643394560331092,
+            "vehicle": 0.9021746333758236,
+            "modelOcclusionLoss": 0.05414041052605853,
+            "cropLoss": 0.012602544769475066,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            -0.5,
+            10.5,
+            1.1265852691651448
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9672428196615623,
+          "primary": {
+            "score": 0.9332375475090295,
+            "person": 0.9648525102183171,
+            "vehicle": 0.901622584799742,
+            "modelOcclusionLoss": 0.054881559814705536,
+            "cropLoss": 0.01188089267626476,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.5245896064380675,
+          "target": [
+            0.0,
+            10.5,
+            1.2275555555555555
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9641281349156534,
+          "primary": {
+            "score": 0.9331895096330318,
+            "person": 0.9663038036879974,
+            "vehicle": 0.9000752155780661,
+            "modelOcclusionLoss": 0.05587396975532717,
+            "cropLoss": 0.010936520611640826,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.25,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            -0.0812060395699884,
+            10.742689924229149,
+            0.2674362903473786
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9678601492965256,
+          "primary": {
+            "score": 0.932720992254134,
+            "person": 0.9624102942524724,
+            "vehicle": 0.9030316902557955,
+            "modelOcclusionLoss": 0.054030786607510456,
+            "cropLoss": 0.013248221138355422,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            1.2327727003802542
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9673847234048036,
+          "primary": {
+            "score": 0.932575582570636,
+            "person": 0.9619922619882415,
+            "vehicle": 0.9031589031530305,
+            "modelOcclusionLoss": 0.0558568816496957,
+            "cropLoss": 0.011567535779668178,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            1.1265852691651448
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9671976630492889,
+          "primary": {
+            "score": 0.932562316409645,
+            "person": 0.9621429437591983,
+            "vehicle": 0.9029816890600917,
+            "modelOcclusionLoss": 0.055867362264273496,
+            "cropLoss": 0.011570321326081646,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -1.5,
+            2.45
+          ],
+          "yawRightDeg": 2.1210963966614536,
+          "pitchDownDeg": 5.891414796606868,
+          "target": [
+            -0.05586007388143688,
+            10.491778005201205,
+            1.2117378859814458
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9647698192685827,
+          "primary": {
+            "score": 0.9302711521371788,
+            "person": 0.9597104784981876,
+            "vehicle": 0.90083182577617,
+            "modelOcclusionLoss": 0.06005975440227451,
+            "cropLoss": 0.009669093460546768,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -1.25,
+            2.6
+          ],
+          "yawRightDeg": -2.0,
+          "pitchDownDeg": 7.5,
+          "target": [
+            -0.4187939604300116,
+            10.742689924229149,
+            1.02017002895125
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9649393421631519,
+          "primary": {
+            "score": 0.9284275578180528,
+            "person": 0.9685651543279598,
+            "vehicle": 0.8882899613081457,
+            "modelOcclusionLoss": 0.05385310793594261,
+            "cropLoss": 0.01771933424600467,
+            "zeroSupportLoss": 0.0
+          }
+        }
+      ]
+    },
+    "011": {
+      "source": "GX010011.MP4",
+      "sampleCounts": {
+        "screen": {
+          "instants": 28,
+          "person": 208,
+          "vehicle": 61
+        },
+        "primary": {
+          "instants": 121,
+          "person": 917,
+          "vehicle": 270
+        },
+        "fresh": {
+          "instants": 121,
+          "person": 922,
+          "vehicle": 271
+        },
+        "previousShift": {
+          "instants": 121,
+          "person": 876,
+          "vehicle": 269
+        }
+      },
+      "oldWinnerId": "back_raise",
+      "previousMountBounds": {
+        "minimum": [
+          0.0,
+          -1.5,
+          1.65
+        ],
+        "maximum": [
+          1.25,
+          0.0,
+          2.6
+        ]
+      },
+      "landmarkCount": 6,
+      "stages": {
+        "mountScreen": {
+          "positions": 32,
+          "tested": 63,
+          "eligible": 63
+        },
+        "angleScreen": {
+          "shortlistedMounts": 10,
+          "cumulativeTested": 463,
+          "cumulativeEligible": 463
+        },
+        "fullPrimary": {
+          "poses": 32,
+          "inside": 16
+        }
+      },
+      "choices": {
+        "previous": {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.29826460357516,
+          "target": [
+            0.0,
+            10.5,
+            1.2755555555555556
+          ],
+          "hfovDeg": 90.0,
+          "covered": 6,
+          "metrics": {
+            "primary": {
+              "score": 0.8379579601588285,
+              "person": 0.8742977145997644,
+              "vehicle": 0.8016182057178927,
+              "modelOcclusionLoss": 0.14876692744939374,
+              "cropLoss": 0.013275112391777862,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.8251405996617702,
+              "person": 0.8690566388147942,
+              "vehicle": 0.7812245605087461,
+              "modelOcclusionLoss": 0.16213884690768718,
+              "cropLoss": 0.012720553430542814,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.8257043047953334,
+              "person": 0.8681661137045611,
+              "vehicle": 0.7832424958861056,
+              "modelOcclusionLoss": 0.16260171836909137,
+              "cropLoss": 0.011693976835575232,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.8374402117952555,
+              "person": 0.8736549381462257,
+              "vehicle": 0.8012254854442854,
+              "modelOcclusionLoss": 0.14930745026557737,
+              "cropLoss": 0.013252337939167335,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "fresh": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "double": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            }
+          }
+        },
+        "withinPreviousBounds": {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 9.0,
+          "target": [
+            0.0,
+            10.5,
+            0.6993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "covered": 6,
+          "metrics": {
+            "primary": {
+              "score": 0.838298982169015,
+              "person": 0.8746930648084354,
+              "vehicle": 0.8019048995295944,
+              "modelOcclusionLoss": 0.14846753786924366,
+              "cropLoss": 0.01323347996174146,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.8253466810716203,
+              "person": 0.8694277001778926,
+              "vehicle": 0.781265661965348,
+              "modelOcclusionLoss": 0.16195685278883504,
+              "cropLoss": 0.012696466139544461,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.8259707200184347,
+              "person": 0.8682735414038354,
+              "vehicle": 0.7836678986330341,
+              "modelOcclusionLoss": 0.16235744167161756,
+              "cropLoss": 0.011671838309947346,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.8376612733866728,
+              "person": 0.8738585099702703,
+              "vehicle": 0.8014640368030755,
+              "modelOcclusionLoss": 0.14910833272298848,
+              "cropLoss": 0.013230393890338516,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.03410220101864869,
+              "occlusionReductionPp": 0.02993895801500779,
+              "cropReductionPp": 0.00416324300364021
+            },
+            "fresh": {
+              "visibilityGainPp": 0.02060814098501229,
+              "occlusionReductionPp": 0.018199411885214123,
+              "cropReductionPp": 0.002408729099835291
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.026641522310133503,
+              "occlusionReductionPp": 0.024427669747381642,
+              "cropReductionPp": 0.0022138525627886374
+            },
+            "double": {
+              "visibilityGainPp": 0.02210615914173264,
+              "occlusionReductionPp": 0.019911754258888914,
+              "cropReductionPp": 0.0021944048828818896
+            }
+          }
+        },
+        "bestAdded": {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 8.5,
+          "target": [
+            0.0,
+            10.0,
+            1.1065879838104662
+          ],
+          "hfovDeg": 90.0,
+          "covered": 6,
+          "metrics": {
+            "primary": {
+              "score": 0.8506262501820914,
+              "person": 0.8791325532643564,
+              "vehicle": 0.8221199470998265,
+              "modelOcclusionLoss": 0.14278745538741827,
+              "cropLoss": 0.006586294430489962,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.8372744804098284,
+              "person": 0.8745082124602872,
+              "vehicle": 0.8000407483593697,
+              "modelOcclusionLoss": 0.1554109730555247,
+              "cropLoss": 0.007314546534646549,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.8374527083128405,
+              "person": 0.8719103831689352,
+              "vehicle": 0.8029950334567457,
+              "modelOcclusionLoss": 0.15637478866422816,
+              "cropLoss": 0.00617250302293115,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.8504547071480637,
+              "person": 0.8786617055103342,
+              "vehicle": 0.8222477087857932,
+              "modelOcclusionLoss": 0.14296727198028142,
+              "cropLoss": 0.006578020871654949,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 1.2668290023262863,
+              "occlusionReductionPp": 0.5979472061975466,
+              "cropReductionPp": 0.6688817961287901
+            },
+            "fresh": {
+              "visibilityGainPp": 1.2133880748058212,
+              "occlusionReductionPp": 0.6727873852162475,
+              "cropReductionPp": 0.5406006895896265
+            },
+            "previousShift": {
+              "visibilityGainPp": 1.1748403517507056,
+              "occlusionReductionPp": 0.6226929704863216,
+              "cropReductionPp": 0.5521473812644082
+            },
+            "double": {
+              "visibilityGainPp": 1.3014495352808186,
+              "occlusionReductionPp": 0.6340178285295955,
+              "cropReductionPp": 0.6674317067512386
+            }
+          }
+        }
+      },
+      "bestOfBothRegions": "bestAdded",
+      "fullPrimaryFinalists": [
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 8.5,
+          "target": [
+            0.0,
+            10.0,
+            1.1065879838104662
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8496146759977361,
+          "primary": {
+            "score": 0.8506262501820914,
+            "person": 0.8791325532643564,
+            "vehicle": 0.8221199470998265,
+            "modelOcclusionLoss": 0.14278745538741827,
+            "cropLoss": 0.006586294430489962,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 13.0,
+          "target": [
+            0.0,
+            10.0,
+            0.12958170649324252
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8490652618807628,
+          "primary": {
+            "score": 0.8505337518220704,
+            "person": 0.8788430479143217,
+            "vehicle": 0.822224455729819,
+            "modelOcclusionLoss": 0.1425844645511984,
+            "cropLoss": 0.006881783626731243,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 9.0,
+          "target": [
+            0.0,
+            10.0,
+            0.9993867161055645
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8497050230012335,
+          "primary": {
+            "score": 0.850377016837733,
+            "person": 0.8786974850237442,
+            "vehicle": 0.8220565486517218,
+            "modelOcclusionLoss": 0.14306072575912412,
+            "cropLoss": 0.006562257403143008,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            0.0,
+            10.0,
+            1.532772700380254
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8500989486565051,
+          "primary": {
+            "score": 0.8503688017226338,
+            "person": 0.8788168042413711,
+            "vehicle": 0.8219207992038967,
+            "modelOcclusionLoss": 0.14287887406841926,
+            "cropLoss": 0.00675232420894711,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 7.286142995456735,
+          "target": [
+            0.0,
+            10.0,
+            1.3657142857142857
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8498944029799245,
+          "primary": {
+            "score": 0.850365560788847,
+            "person": 0.878914792874223,
+            "vehicle": 0.821816328703471,
+            "modelOcclusionLoss": 0.14298296282182346,
+            "cropLoss": 0.006651476389329558,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            0.0,
+            10.0,
+            1.4265852691651446
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8501250088839869,
+          "primary": {
+            "score": 0.8503050792962463,
+            "person": 0.8788939310909573,
+            "vehicle": 0.8217162275015354,
+            "modelOcclusionLoss": 0.1430117137177324,
+            "cropLoss": 0.006683206986021262,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.0,
+            10.0,
+            0.5674362903473784
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8495064827050611,
+          "primary": {
+            "score": 0.8502634529246669,
+            "person": 0.8787669018643256,
+            "vehicle": 0.8217600039850081,
+            "modelOcclusionLoss": 0.1430934349184689,
+            "cropLoss": 0.006643112156863997,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 7.5,
+          "target": [
+            0.0,
+            10.0,
+            1.32017002895125
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8498874112314541,
+          "primary": {
+            "score": 0.8502125663510948,
+            "person": 0.8785621137390418,
+            "vehicle": 0.8218630189631477,
+            "modelOcclusionLoss": 0.14314658635852703,
+            "cropLoss": 0.006640847290377545,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 5.0,
+          "target": [
+            0.0,
+            10.0,
+            1.8501360376889118
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8490863396821144,
+          "primary": {
+            "score": 0.8500819778313689,
+            "person": 0.8786949433322279,
+            "vehicle": 0.8214690123305098,
+            "modelOcclusionLoss": 0.1429315328172924,
+            "cropLoss": 0.006986489351338855,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.29826460357516,
+          "target": [
+            0.0,
+            10.0,
+            1.5755555555555554
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8490472513734442,
+          "primary": {
+            "score": 0.8500661894415324,
+            "person": 0.8787174757248746,
+            "vehicle": 0.8214149031581904,
+            "modelOcclusionLoss": 0.1431621217592789,
+            "cropLoss": 0.00677168879918873,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -1.75,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.0,
+            10.25,
+            0.5674362903473784
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8470437656084393,
+          "primary": {
+            "score": 0.8486796544303178,
+            "person": 0.8804912347067853,
+            "vehicle": 0.8168680741538503,
+            "modelOcclusionLoss": 0.14189770526136147,
+            "cropLoss": 0.009422640308320962,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.75
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.681340898544917,
+          "target": [
+            0.0,
+            10.0,
+            1.3442857142857143
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8463968842724248,
+          "primary": {
+            "score": 0.8459466697760922,
+            "person": 0.8744376503100403,
+            "vehicle": 0.8174556892421441,
+            "modelOcclusionLoss": 0.14712327937599476,
+            "cropLoss": 0.006930050847913037,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            0.4187939604300116,
+            9.992689924229149,
+            1.4265852691651446
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8475253185628385,
+          "primary": {
+            "score": 0.8442348911153126,
+            "person": 0.8783197821624829,
+            "vehicle": 0.8101500000681424,
+            "modelOcclusionLoss": 0.14279322648243054,
+            "cropLoss": 0.012971882402256567,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            0.4187939604300116,
+            9.992689924229149,
+            1.532772700380254
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8475264014215229,
+          "primary": {
+            "score": 0.8441933268570772,
+            "person": 0.8778884223065977,
+            "vehicle": 0.8104982314075565,
+            "modelOcclusionLoss": 0.14282117787089757,
+            "cropLoss": 0.012985495272025534,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.5,
+            10.0,
+            0.5674362903473784
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8473965197769129,
+          "primary": {
+            "score": 0.8435889725732505,
+            "person": 0.8682778650375548,
+            "vehicle": 0.8189000801089462,
+            "modelOcclusionLoss": 0.1487737051497681,
+            "cropLoss": 0.007637322276981438,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -2.0,
+            2.75
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 5.5,
+          "target": [
+            0.5,
+            10.0,
+            1.5945314216295365
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8437554755291694,
+          "primary": {
+            "score": 0.8387234825548501,
+            "person": 0.8625831841527747,
+            "vehicle": 0.8148637809569255,
+            "modelOcclusionLoss": 0.15336863635896025,
+            "cropLoss": 0.00790788108618975,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 9.0,
+          "target": [
+            0.0,
+            10.5,
+            0.6993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.834562441124557,
+          "primary": {
+            "score": 0.838298982169015,
+            "person": 0.8746930648084354,
+            "vehicle": 0.8019048995295944,
+            "modelOcclusionLoss": 0.14846753786924366,
+            "cropLoss": 0.01323347996174146,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.29826460357516,
+          "target": [
+            0.0,
+            10.5,
+            1.2755555555555556
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.834705727237488,
+          "primary": {
+            "score": 0.8379579601588285,
+            "person": 0.8742977145997644,
+            "vehicle": 0.8016182057178927,
+            "modelOcclusionLoss": 0.14876692744939374,
+            "cropLoss": 0.013275112391777862,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            0.0,
+            10.5,
+            1.1265852691651448
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8345187684137494,
+          "primary": {
+            "score": 0.8378587872234773,
+            "person": 0.8743336419633512,
+            "vehicle": 0.8013839324836034,
+            "modelOcclusionLoss": 0.14894670696861775,
+            "cropLoss": 0.013194505807904754,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            0.0,
+            10.5,
+            1.2327727003802542
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8346084401929845,
+          "primary": {
+            "score": 0.837768895154991,
+            "person": 0.874104048426723,
+            "vehicle": 0.801433741883259,
+            "modelOcclusionLoss": 0.14902903130370165,
+            "cropLoss": 0.01320207354130759,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 13.0,
+          "target": [
+            0.0,
+            10.5,
+            -0.1704182935067573
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.834524475445607,
+          "primary": {
+            "score": 0.8371426086615261,
+            "person": 0.873980820990047,
+            "vehicle": 0.8003043963330052,
+            "modelOcclusionLoss": 0.1488933177764809,
+            "cropLoss": 0.013964073561993202,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -1.25,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.0,
+            10.75,
+            0.2674362903473786
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8328934760197153,
+          "primary": {
+            "score": 0.8342630228220798,
+            "person": 0.8755690136588447,
+            "vehicle": 0.7929570319853149,
+            "modelOcclusionLoss": 0.14824237135402663,
+            "cropLoss": 0.017494605823893852,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -2.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            0.0812060395699884,
+            10.492689924229149,
+            1.2327727003802542
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8314312632695859,
+          "primary": {
+            "score": 0.8316896573215597,
+            "person": 0.861079519662896,
+            "vehicle": 0.8022997949802234,
+            "modelOcclusionLoss": 0.15631766168979228,
+            "cropLoss": 0.011992680988648198,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 9.0,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            0.6993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8359411261800054,
+          "primary": {
+            "score": 0.8298774309084258,
+            "person": 0.8737383484090591,
+            "vehicle": 0.7860165134077927,
+            "modelOcclusionLoss": 0.14799564239990387,
+            "cropLoss": 0.022126926691670285,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.5,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            1.02017002895125
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8360808366474219,
+          "primary": {
+            "score": 0.8298249716669915,
+            "person": 0.8735738975706582,
+            "vehicle": 0.7860760457633249,
+            "modelOcclusionLoss": 0.14815236764115908,
+            "cropLoss": 0.02202266069184951,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            1.1265852691651448
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8363276097586745,
+          "primary": {
+            "score": 0.8294677813658767,
+            "person": 0.8731416858987212,
+            "vehicle": 0.7857938768330323,
+            "modelOcclusionLoss": 0.14848819032496002,
+            "cropLoss": 0.022044028309163553,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            0.2674362903473786
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8357794140993438,
+          "primary": {
+            "score": 0.8294468896609588,
+            "person": 0.8739301593712757,
+            "vehicle": 0.7849636199506419,
+            "modelOcclusionLoss": 0.14801656641884703,
+            "cropLoss": 0.022536543920194076,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            1.2327727003802542
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8359079670873819,
+          "primary": {
+            "score": 0.8294051809144137,
+            "person": 0.8730328370308551,
+            "vehicle": 0.7857775247979724,
+            "modelOcclusionLoss": 0.1485470340230638,
+            "cropLoss": 0.02204778506252295,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 5.0,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            1.550136037688912
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8357010694064206,
+          "primary": {
+            "score": 0.8291536680245255,
+            "person": 0.8729745003097917,
+            "vehicle": 0.7853328357392594,
+            "modelOcclusionLoss": 0.14853081398863224,
+            "cropLoss": 0.022315517986842056,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 5.5,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            1.4445314216295366
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8353870210192285,
+          "primary": {
+            "score": 0.8290974229614148,
+            "person": 0.8727822587022546,
+            "vehicle": 0.7854125872205748,
+            "modelOcclusionLoss": 0.1486566731541306,
+            "cropLoss": 0.022245903884454656,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -1.5,
+            2.45
+          ],
+          "yawRightDeg": 2.0,
+          "pitchDownDeg": 6.5,
+          "target": [
+            0.4187939604300116,
+            10.492689924229149,
+            1.0827727003802543
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8329644397337045,
+          "primary": {
+            "score": 0.8248891276812745,
+            "person": 0.868373447042737,
+            "vehicle": 0.7814048083198121,
+            "modelOcclusionLoss": 0.1525696491453161,
+            "cropLoss": 0.02254122317340949,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -1.25,
+            2.6
+          ],
+          "yawRightDeg": 0.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.5,
+            10.75,
+            0.2674362903473786
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8289924894512419,
+          "primary": {
+            "score": 0.8240055319736189,
+            "person": 0.8637232308487087,
+            "vehicle": 0.7842878330985291,
+            "modelOcclusionLoss": 0.15418094383526348,
+            "cropLoss": 0.0218135241911178,
+            "zeroSupportLoss": 0.0
+          }
+        }
+      ]
+    },
+    "013": {
+      "source": "GX010013.MP4",
+      "sampleCounts": {
+        "screen": {
+          "instants": 28,
+          "person": 96,
+          "vehicle": 69
+        },
+        "primary": {
+          "instants": 128,
+          "person": 395,
+          "vehicle": 313
+        },
+        "fresh": {
+          "instants": 124,
+          "person": 360,
+          "vehicle": 310
+        },
+        "previousShift": {
+          "instants": 125,
+          "person": 374,
+          "vehicle": 317
+        }
+      },
+      "oldWinnerId": "right_back_raise",
+      "previousMountBounds": {
+        "minimum": [
+          0.0,
+          -1.5,
+          1.65
+        ],
+        "maximum": [
+          1.25,
+          0.0,
+          2.6
+        ]
+      },
+      "landmarkCount": 7,
+      "stages": {
+        "mountScreen": {
+          "positions": 28,
+          "tested": 55,
+          "eligible": 55
+        },
+        "angleScreen": {
+          "shortlistedMounts": 10,
+          "cumulativeTested": 410,
+          "cumulativeEligible": 410
+        },
+        "fullPrimary": {
+          "poses": 31,
+          "inside": 16
+        }
+      },
+      "choices": {
+        "previous": {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -5.290081205371269,
+          "pitchDownDeg": 5.989647846126662,
+          "target": [
+            0.14362147327116648,
+            10.448888088671403,
+            1.3409412365825875
+          ],
+          "hfovDeg": 90.0,
+          "covered": 7,
+          "metrics": {
+            "primary": {
+              "score": 0.9044695396973432,
+              "person": 0.9519907455781031,
+              "vehicle": 0.8569483338165832,
+              "modelOcclusionLoss": 0.0942828128819796,
+              "cropLoss": 0.00124764742067737,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.8943591734683081,
+              "person": 0.9328435531937461,
+              "vehicle": 0.8558747937428699,
+              "modelOcclusionLoss": 0.10322190306130338,
+              "cropLoss": 0.0024189234703885457,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.9056430779822336,
+              "person": 0.955263044179696,
+              "vehicle": 0.8560231117847713,
+              "modelOcclusionLoss": 0.09213062828331273,
+              "cropLoss": 0.002226293734453828,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.9044466999198917,
+              "person": 0.9521226852173608,
+              "vehicle": 0.8567707146224225,
+              "modelOcclusionLoss": 0.0943122886974582,
+              "cropLoss": 0.0012410113826501748,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "fresh": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "double": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            }
+          }
+        },
+        "withinPreviousBounds": {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -3.5,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.5174175255817175,
+            10.477617581062404,
+            0.2674362903473786
+          ],
+          "hfovDeg": 90.0,
+          "covered": 7,
+          "metrics": {
+            "primary": {
+              "score": 0.905185855592002,
+              "person": 0.9520837501388191,
+              "vehicle": 0.858287961045185,
+              "modelOcclusionLoss": 0.09412805414606344,
+              "cropLoss": 0.0006860902619343766,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.8950533038703882,
+              "person": 0.9324742422848544,
+              "vehicle": 0.8576323654559219,
+              "modelOcclusionLoss": 0.1031844044891479,
+              "cropLoss": 0.0017622916404643181,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.9060864813064736,
+              "person": 0.9547082140117423,
+              "vehicle": 0.8574647486012049,
+              "modelOcclusionLoss": 0.09261906934593674,
+              "cropLoss": 0.0012944493475897472,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.9050177401719399,
+              "person": 0.9519764380825176,
+              "vehicle": 0.8580590422613621,
+              "modelOcclusionLoss": 0.0942928463909103,
+              "cropLoss": 0.0006894134371496612,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.07163158946588144,
+              "occlusionReductionPp": 0.01547587359161523,
+              "cropReductionPp": 0.05615571587429934
+            },
+            "fresh": {
+              "visibilityGainPp": 0.06941304020801065,
+              "occlusionReductionPp": 0.0037498572155486576,
+              "cropReductionPp": 0.06566318299242276
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.04434033242399771,
+              "occlusionReductionPp": -0.04884410626240093,
+              "cropReductionPp": 0.09318443868640808
+            },
+            "double": {
+              "visibilityGainPp": 0.05710402520482383,
+              "occlusionReductionPp": 0.0019442306547892696,
+              "cropReductionPp": 0.05515979455005135
+            }
+          }
+        },
+        "bestAdded": {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -3.0,
+          "pitchDownDeg": 8.0,
+          "target": [
+            0.621968525084674,
+            9.983554417054886,
+            1.2135099835713024
+          ],
+          "hfovDeg": 90.0,
+          "covered": 7,
+          "metrics": {
+            "primary": {
+              "score": 0.9104555933680223,
+              "person": 0.955222701728393,
+              "vehicle": 0.8656884850076517,
+              "modelOcclusionLoss": 0.08934848448395216,
+              "cropLoss": 0.00019592214802532774,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.8992572469023776,
+              "person": 0.9351227642114535,
+              "vehicle": 0.8633917295933017,
+              "modelOcclusionLoss": 0.10023524621267196,
+              "cropLoss": 0.0005075068849507648,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.9106547350113445,
+              "person": 0.9567404683166495,
+              "vehicle": 0.8645690017060396,
+              "modelOcclusionLoss": 0.08908924678085743,
+              "cropLoss": 0.0002560182077979861,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.9100124023061136,
+              "person": 0.9546833774766416,
+              "vehicle": 0.8653414271355856,
+              "modelOcclusionLoss": 0.08978735380945169,
+              "cropLoss": 0.00020024388443491022,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.5986053670679059,
+              "occlusionReductionPp": 0.4934328398027432,
+              "cropReductionPp": 0.10517252726520424
+            },
+            "fresh": {
+              "visibilityGainPp": 0.4898073434069561,
+              "occlusionReductionPp": 0.29866568486314193,
+              "cropReductionPp": 0.1911416585437781
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.5011657029110883,
+              "occlusionReductionPp": 0.30413815024552954,
+              "cropReductionPp": 0.1970275526655842
+            },
+            "double": {
+              "visibilityGainPp": 0.5565702386221894,
+              "occlusionReductionPp": 0.452493488800651,
+              "cropReductionPp": 0.10407674982152645
+            }
+          }
+        }
+      },
+      "bestOfBothRegions": "bestAdded",
+      "fullPrimaryFinalists": [
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -3.0,
+          "pitchDownDeg": 8.0,
+          "target": [
+            0.621968525084674,
+            9.983554417054886,
+            1.2135099835713024
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8921408162954363,
+          "primary": {
+            "score": 0.9104555933680223,
+            "person": 0.955222701728393,
+            "vehicle": 0.8656884850076517,
+            "modelOcclusionLoss": 0.08934848448395216,
+            "cropLoss": 0.00019592214802532774,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -3.0,
+          "pitchDownDeg": 6.0,
+          "target": [
+            0.621968525084674,
+            9.983554417054886,
+            1.6387491768118823
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8936613051012362,
+          "primary": {
+            "score": 0.910273589429578,
+            "person": 0.9543775082855386,
+            "vehicle": 0.8661696705736175,
+            "modelOcclusionLoss": 0.08952785700035867,
+            "cropLoss": 0.00019855357006319182,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -3.0,
+          "pitchDownDeg": 13.0,
+          "target": [
+            0.621968525084674,
+            9.983554417054886,
+            0.12958170649324252
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8919441871733511,
+          "primary": {
+            "score": 0.9101776955833794,
+            "person": 0.9549568182824637,
+            "vehicle": 0.8653985728842951,
+            "modelOcclusionLoss": 0.08955665365406273,
+            "cropLoss": 0.00026565076255804897,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -3.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            0.621968525084674,
+            9.983554417054886,
+            1.4265852691651446
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8918450460136276,
+          "primary": {
+            "score": 0.9100150385893148,
+            "person": 0.9549612935348992,
+            "vehicle": 0.8650687836437303,
+            "modelOcclusionLoss": 0.0897879776480106,
+            "cropLoss": 0.00019698376267448178,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -5.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.2041310870281019,
+            9.954336377100947,
+            0.5674362903473784
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8936944599537444,
+          "primary": {
+            "score": 0.9098740971570407,
+            "person": 0.9549755819530962,
+            "vehicle": 0.8647726123609852,
+            "modelOcclusionLoss": 0.08946442581500368,
+            "cropLoss": 0.0006614770279557127,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -5.10216525235819,
+          "pitchDownDeg": 6.986658865749677,
+          "target": [
+            0.18281674430593364,
+            9.952452463773541,
+            1.4294214736535766
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8936768187732035,
+          "primary": {
+            "score": 0.9095681725598692,
+            "person": 0.9547815470312143,
+            "vehicle": 0.8643547980885241,
+            "modelOcclusionLoss": 0.08976154142561808,
+            "cropLoss": 0.0006702860145128483,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -1.0,
+          "pitchDownDeg": 6.0,
+          "target": [
+            1.0405711227525978,
+            9.998172341876696,
+            1.6387491768118823
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8913313813707053,
+          "primary": {
+            "score": 0.9094364759490864,
+            "person": 0.9545908517629149,
+            "vehicle": 0.8642821001352579,
+            "modelOcclusionLoss": 0.08984225692272259,
+            "cropLoss": 0.0007212671281910708,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -5.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            0.2041310870281019,
+            9.954336377100947,
+            1.4265852691651446
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8914296798534542,
+          "primary": {
+            "score": 0.9092674195318572,
+            "person": 0.9545513610912912,
+            "vehicle": 0.8639834779724231,
+            "modelOcclusionLoss": 0.09011064586656695,
+            "cropLoss": 0.0006219346015759198,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.75,
+            2.9
+          ],
+          "yawRightDeg": -5.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.2041310870281019,
+            10.204336377100947,
+            0.5674362903473784
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.891534437931963,
+          "primary": {
+            "score": 0.9089964377531798,
+            "person": 0.9540320592764313,
+            "vehicle": 0.8639608162299284,
+            "modelOcclusionLoss": 0.09015480316772813,
+            "cropLoss": 0.0008487590790919603,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -7.0,
+          "pitchDownDeg": 11.0,
+          "target": [
+            -0.21243212086176966,
+            9.910553819695863,
+            0.5674362903473784
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8935374284114255,
+          "primary": {
+            "score": 0.9088929158916705,
+            "person": 0.9550558540224658,
+            "vehicle": 0.8627299777608752,
+            "modelOcclusionLoss": 0.08916076320650815,
+            "cropLoss": 0.0019463209018215307,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -7.0,
+          "pitchDownDeg": 7.0,
+          "target": [
+            -0.21243212086176966,
+            9.910553819695863,
+            1.4265852691651446
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8924402571305606,
+          "primary": {
+            "score": 0.9085371895545256,
+            "person": 0.9542234482391954,
+            "vehicle": 0.8628509308698556,
+            "modelOcclusionLoss": 0.08960138789853608,
+            "cropLoss": 0.0018614225469385315,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.9
+          ],
+          "yawRightDeg": -7.0,
+          "pitchDownDeg": 8.0,
+          "target": [
+            -0.21243212086176966,
+            9.910553819695863,
+            1.2135099835713024
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8913725543930842,
+          "primary": {
+            "score": 0.9084491446700238,
+            "person": 0.954551599619932,
+            "vehicle": 0.8623466897201156,
+            "modelOcclusionLoss": 0.08969560387600498,
+            "cropLoss": 0.0018552514539714557,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.9
+          ],
+          "yawRightDeg": -5.5,
+          "pitchDownDeg": 8.0,
+          "target": [
+            0.09985096975731222,
+            10.444754380406145,
+            1.2135099835713024
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8883778857510607,
+          "primary": {
+            "score": 0.9083684194018012,
+            "person": 0.954156442742475,
+            "vehicle": 0.8625803960611275,
+            "modelOcclusionLoss": 0.09031708221769963,
+            "cropLoss": 0.0013144983804989625,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -2.0,
+            2.75
+          ],
+          "yawRightDeg": -3.0,
+          "pitchDownDeg": 7.5,
+          "target": [
+            0.621968525084674,
+            9.983554417054886,
+            1.17017002895125
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8891963820252671,
+          "primary": {
+            "score": 0.9081447912449938,
+            "person": 0.9540828073042289,
+            "vehicle": 0.8622067751857587,
+            "modelOcclusionLoss": 0.09163972858475244,
+            "cropLoss": 0.00021548017025393307,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.75,
+            2.75
+          ],
+          "yawRightDeg": -5.290081205371269,
+          "pitchDownDeg": 5.989647846126662,
+          "target": [
+            0.14362147327116648,
+            10.198888088671403,
+            1.4909412365825874
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.8862748038407663,
+          "primary": {
+            "score": 0.9070649653471525,
+            "person": 0.9530561281366241,
+            "vehicle": 0.8610738025576808,
+            "modelOcclusionLoss": 0.0919488565428577,
+            "cropLoss": 0.0009861781099897837,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -3.5,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.5174175255817175,
+            10.477617581062404,
+            0.2674362903473786
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8770601059834423,
+          "primary": {
+            "score": 0.905185855592002,
+            "person": 0.9520837501388191,
+            "vehicle": 0.858287961045185,
+            "modelOcclusionLoss": 0.09412805414606344,
+            "cropLoss": 0.0006860902619343766,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -3.5,
+          "pitchDownDeg": 5.0,
+          "target": [
+            0.5174175255817175,
+            10.477617581062404,
+            1.550136037688912
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8791723471385309,
+          "primary": {
+            "score": 0.9051683178721632,
+            "person": 0.951802004516176,
+            "vehicle": 0.8585346312281505,
+            "modelOcclusionLoss": 0.09418191500245249,
+            "cropLoss": 0.0006497671253841758,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -3.5,
+          "pitchDownDeg": 9.0,
+          "target": [
+            0.5174175255817175,
+            10.477617581062404,
+            0.6993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.879376538915454,
+          "primary": {
+            "score": 0.9048408404432116,
+            "person": 0.9518015089907009,
+            "vehicle": 0.8578801718957223,
+            "modelOcclusionLoss": 0.09450166005627643,
+            "cropLoss": 0.0006574995005119708,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -5.5,
+          "pitchDownDeg": 13.0,
+          "target": [
+            0.09985096975731222,
+            10.444754380406145,
+            -0.1704182935067573
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8783957278030836,
+          "primary": {
+            "score": 0.9047376838508456,
+            "person": 0.9521659846525964,
+            "vehicle": 0.857309383049095,
+            "modelOcclusionLoss": 0.09376548217059713,
+            "cropLoss": 0.0014968339785574778,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 9.0,
+          "target": [
+            0.9358766203055222,
+            10.495887899706688,
+            0.6993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8772733551269258,
+          "primary": {
+            "score": 0.9046614367268682,
+            "person": 0.9520827049926265,
+            "vehicle": 0.8572401684611097,
+            "modelOcclusionLoss": 0.09421387962703133,
+            "cropLoss": 0.0011246836461004694,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.75,
+            -1.25,
+            2.6
+          ],
+          "yawRightDeg": -3.0,
+          "pitchDownDeg": 9.0,
+          "target": [
+            0.12196852508467404,
+            10.733554417054886,
+            0.6993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8751924722889102,
+          "primary": {
+            "score": 0.9046318325460607,
+            "person": 0.9514156564482433,
+            "vehicle": 0.8578480086438781,
+            "modelOcclusionLoss": 0.09433983104224157,
+            "cropLoss": 0.0010283364116978934,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -5.5,
+          "pitchDownDeg": 6.0,
+          "target": [
+            0.09985096975731222,
+            10.444754380406145,
+            1.3387491768118824
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8782302907464281,
+          "primary": {
+            "score": 0.9045546237798165,
+            "person": 0.9520906830077145,
+            "vehicle": 0.8570185645519187,
+            "modelOcclusionLoss": 0.09408420443100006,
+            "cropLoss": 0.0013611717891833953,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -5.290081205371269,
+          "pitchDownDeg": 5.989647846126662,
+          "target": [
+            0.14362147327116648,
+            10.448888088671403,
+            1.3409412365825875
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8777012712469129,
+          "primary": {
+            "score": 0.9044695396973432,
+            "person": 0.9519907455781031,
+            "vehicle": 0.8569483338165832,
+            "modelOcclusionLoss": 0.0942828128819796,
+            "cropLoss": 0.00124764742067737,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -3.5,
+          "pitchDownDeg": 7.0,
+          "target": [
+            0.5174175255817175,
+            10.477617581062404,
+            1.1265852691651448
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8765742530065437,
+          "primary": {
+            "score": 0.9044452219701637,
+            "person": 0.9512987785638082,
+            "vehicle": 0.8575916653765194,
+            "modelOcclusionLoss": 0.09490726452880444,
+            "cropLoss": 0.0006475135010318436,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -5.5,
+          "pitchDownDeg": 11.0,
+          "target": [
+            0.09985096975731222,
+            10.444754380406145,
+            0.2674362903473786
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8782808223675546,
+          "primary": {
+            "score": 0.9044055846046877,
+            "person": 0.9515384132266902,
+            "vehicle": 0.8572727559826853,
+            "modelOcclusionLoss": 0.09418520078814197,
+            "cropLoss": 0.001409214607170126,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -5.5,
+          "pitchDownDeg": 5.0,
+          "target": [
+            0.09985096975731222,
+            10.444754380406145,
+            1.550136037688912
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8796981832178028,
+          "primary": {
+            "score": 0.9043076341639412,
+            "person": 0.9522314002917412,
+            "vehicle": 0.8563838680361412,
+            "modelOcclusionLoss": 0.09432885352448199,
+            "cropLoss": 0.0013635123115766307,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -5.5,
+          "pitchDownDeg": 7.0,
+          "target": [
+            0.09985096975731222,
+            10.444754380406145,
+            1.1265852691651448
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8772768873741152,
+          "primary": {
+            "score": 0.9041754053915967,
+            "person": 0.9522249989289981,
+            "vehicle": 0.8561258118541951,
+            "modelOcclusionLoss": 0.09445439322116733,
+            "cropLoss": 0.0013702013872361248,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -5.5,
+          "pitchDownDeg": 9.0,
+          "target": [
+            0.09985096975731222,
+            10.444754380406145,
+            0.6993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8798371952893906,
+          "primary": {
+            "score": 0.9040976635335617,
+            "person": 0.9517892312558366,
+            "vehicle": 0.8564060958112868,
+            "modelOcclusionLoss": 0.09452890636826675,
+            "cropLoss": 0.0013734300981715455,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.75,
+            -1.5,
+            2.6
+          ],
+          "yawRightDeg": -5.0,
+          "pitchDownDeg": 9.0,
+          "target": [
+            -0.2958689129718981,
+            10.454336377100947,
+            0.6993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8744142909358696,
+          "primary": {
+            "score": 0.9037774679596768,
+            "person": 0.9504749210181481,
+            "vehicle": 0.8570800149012054,
+            "modelOcclusionLoss": 0.09413788914365008,
+            "cropLoss": 0.0020846428966729575,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            1.25,
+            -1.5,
+            2.45
+          ],
+          "yawRightDeg": -5.5,
+          "pitchDownDeg": 13.0,
+          "target": [
+            0.09985096975731222,
+            10.444754380406145,
+            -0.3204182935067572
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8753144823610322,
+          "primary": {
+            "score": 0.9022780510533217,
+            "person": 0.9509368269296049,
+            "vehicle": 0.8536192751770386,
+            "modelOcclusionLoss": 0.09617845820394078,
+            "cropLoss": 0.0015434907427374386,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.75,
+            -1.25,
+            2.45
+          ],
+          "yawRightDeg": -3.0,
+          "pitchDownDeg": 5.5,
+          "target": [
+            0.12196852508467404,
+            10.733554417054886,
+            1.2945314216295367
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.8685185200346978,
+          "primary": {
+            "score": 0.9020233620131444,
+            "person": 0.9501443877726757,
+            "vehicle": 0.8539023362536131,
+            "modelOcclusionLoss": 0.09692749838564742,
+            "cropLoss": 0.001049139601208211,
+            "zeroSupportLoss": 0.0
+          }
+        }
+      ]
+    },
+    "014": {
+      "source": "GX010014.MP4",
+      "sampleCounts": {
+        "screen": {
+          "instants": 28,
+          "person": 141,
+          "vehicle": 33
+        },
+        "primary": {
+          "instants": 128,
+          "person": 615,
+          "vehicle": 184
+        },
+        "fresh": {
+          "instants": 125,
+          "person": 586,
+          "vehicle": 178
+        },
+        "previousShift": {
+          "instants": 125,
+          "person": 598,
+          "vehicle": 186
+        }
+      },
+      "oldWinnerId": "back_raised_yaw0_pitch11",
+      "previousMountBounds": {
+        "minimum": [
+          -1.5,
+          -2.0,
+          1.65
+        ],
+        "maximum": [
+          1.5,
+          0.0,
+          2.8
+        ]
+      },
+      "landmarkCount": 8,
+      "stages": {
+        "mountScreen": {
+          "positions": 48,
+          "tested": 95,
+          "eligible": 95
+        },
+        "angleScreen": {
+          "shortlistedMounts": 11,
+          "cumulativeTested": 498,
+          "cumulativeEligible": 498
+        },
+        "fullPrimary": {
+          "poses": 29,
+          "inside": 16
+        }
+      },
+      "choices": {
+        "previous": {
+          "position": [
+            0.0,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": 0,
+          "pitchDownDeg": 11,
+          "target": [
+            0.0,
+            10.0,
+            0.4674362903473783
+          ],
+          "hfovDeg": 90.0,
+          "covered": 8,
+          "metrics": {
+            "primary": {
+              "score": 0.9415615725079762,
+              "person": 0.966826817582651,
+              "vehicle": 0.9162963274333016,
+              "modelOcclusionLoss": 0.05166183990528783,
+              "cropLoss": 0.006776587586735744,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.9618683126468135,
+              "person": 0.9759923504524921,
+              "vehicle": 0.947744274841135,
+              "modelOcclusionLoss": 0.032911868214137774,
+              "cropLoss": 0.005219819139048975,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.9531275844013795,
+              "person": 0.9781270417907745,
+              "vehicle": 0.9281281270119844,
+              "modelOcclusionLoss": 0.03837213693480748,
+              "cropLoss": 0.00850027866381304,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.9409358641028013,
+              "person": 0.9661659334544516,
+              "vehicle": 0.915705794751151,
+              "modelOcclusionLoss": 0.05227434448402543,
+              "cropLoss": 0.006789791413173464,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "fresh": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            },
+            "double": {
+              "visibilityGainPp": 0.0,
+              "occlusionReductionPp": 0.0,
+              "cropReductionPp": 0.0
+            }
+          }
+        },
+        "withinPreviousBounds": {
+          "position": [
+            -0.5,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": 0.5,
+          "pitchDownDeg": 12.0,
+          "target": [
+            -0.3952815740195128,
+            9.999543076770056,
+            0.2493212599597343
+          ],
+          "hfovDeg": 90.0,
+          "covered": 8,
+          "metrics": {
+            "primary": {
+              "score": 0.9417138947665926,
+              "person": 0.9686771764901635,
+              "vehicle": 0.9147506130430216,
+              "modelOcclusionLoss": 0.05183408710671496,
+              "cropLoss": 0.00645201812669249,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.9608456102091212,
+              "person": 0.9725651862380306,
+              "vehicle": 0.9491260341802117,
+              "modelOcclusionLoss": 0.03475941316698587,
+              "cropLoss": 0.004394976623893035,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.9532845136573187,
+              "person": 0.977760111634026,
+              "vehicle": 0.9288089156806114,
+              "modelOcclusionLoss": 0.03886516755384657,
+              "cropLoss": 0.007850318788834923,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.9416276541961832,
+              "person": 0.9690161714147376,
+              "vehicle": 0.9142391369776288,
+              "modelOcclusionLoss": 0.05192343012139735,
+              "cropLoss": 0.006448915682419448,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.01523222586163886,
+              "occlusionReductionPp": -0.017224720142712535,
+              "cropReductionPp": 0.032456946004325374
+            },
+            "fresh": {
+              "visibilityGainPp": -0.10227024376923133,
+              "occlusionReductionPp": -0.18475449528480986,
+              "cropReductionPp": 0.08248425151559396
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.015692925593924212,
+              "occlusionReductionPp": -0.04930306190390893,
+              "cropReductionPp": 0.06499598749781163
+            },
+            "double": {
+              "visibilityGainPp": 0.06917900933819388,
+              "occlusionReductionPp": 0.03509143626280811,
+              "cropReductionPp": 0.03408757307540164
+            }
+          }
+        },
+        "bestAdded": {
+          "position": [
+            0.5,
+            -2.25,
+            3.1
+          ],
+          "yawRightDeg": -2.33730585912382,
+          "pitchDownDeg": 12.118784739019732,
+          "target": [
+            0.010611565828288594,
+            9.74001663720693,
+            0.5233075365516631
+          ],
+          "hfovDeg": 90.0,
+          "covered": 8,
+          "metrics": {
+            "primary": {
+              "score": 0.9484032919637964,
+              "person": 0.9687987845683702,
+              "vehicle": 0.9280077993592224,
+              "modelOcclusionLoss": 0.04753891956332527,
+              "cropLoss": 0.004057788472878568,
+              "zeroSupportLoss": 0.0
+            },
+            "fresh": {
+              "score": 0.9669667237609427,
+              "person": 0.9797851497887229,
+              "vehicle": 0.9541482977331627,
+              "modelOcclusionLoss": 0.02932604596106843,
+              "cropLoss": 0.00370723027798889,
+              "zeroSupportLoss": 0.0
+            },
+            "previousShift": {
+              "score": 0.957466339777721,
+              "person": 0.9789701805712854,
+              "vehicle": 0.9359624989841567,
+              "modelOcclusionLoss": 0.03648809789159229,
+              "cropLoss": 0.006045562330686809,
+              "zeroSupportLoss": 0.0
+            },
+            "double": {
+              "score": 0.9484292737569181,
+              "person": 0.969002707600981,
+              "vehicle": 0.9278558399128553,
+              "modelOcclusionLoss": 0.04750025688843863,
+              "cropLoss": 0.0040704693546433305,
+              "zeroSupportLoss": 0.0
+            }
+          },
+          "changeFromPreviousPp": {
+            "primary": {
+              "visibilityGainPp": 0.6841719455820128,
+              "occlusionReductionPp": 0.4122920341962565,
+              "cropReductionPp": 0.27187991138571765
+            },
+            "fresh": {
+              "visibilityGainPp": 0.5098411114129231,
+              "occlusionReductionPp": 0.35858222530693423,
+              "cropReductionPp": 0.15125888610600852
+            },
+            "previousShift": {
+              "visibilityGainPp": 0.4338755376341541,
+              "occlusionReductionPp": 0.18840390432151924,
+              "cropReductionPp": 0.24547163331262306
+            },
+            "double": {
+              "visibilityGainPp": 0.7493409654116823,
+              "occlusionReductionPp": 0.47740875955867984,
+              "cropReductionPp": 0.27193220585301336
+            }
+          }
+        }
+      },
+      "bestOfBothRegions": "bestAdded",
+      "fullPrimaryFinalists": [
+        {
+          "position": [
+            0.5,
+            -2.25,
+            3.1
+          ],
+          "yawRightDeg": -2.33730585912382,
+          "pitchDownDeg": 12.118784739019732,
+          "target": [
+            0.010611565828288594,
+            9.74001663720693,
+            0.5233075365516631
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9595683559644773,
+          "primary": {
+            "score": 0.9484032919637964,
+            "person": 0.9687987845683702,
+            "vehicle": 0.9280077993592224,
+            "modelOcclusionLoss": 0.04753891956332527,
+            "cropLoss": 0.004057788472878568,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -2.25,
+            3.1
+          ],
+          "yawRightDeg": -2.5,
+          "pitchDownDeg": 13.0,
+          "target": [
+            -0.02343264838403203,
+            9.738578658982293,
+            0.3295817064932427
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9596945045843249,
+          "primary": {
+            "score": 0.948036024878286,
+            "person": 0.9686628252438216,
+            "vehicle": 0.9274092245127504,
+            "modelOcclusionLoss": 0.04777649646741958,
+            "cropLoss": 0.004187478654294584,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -2.25,
+            3.1
+          ],
+          "yawRightDeg": -2.5,
+          "pitchDownDeg": 9.0,
+          "target": [
+            -0.02343264838403203,
+            9.738578658982293,
+            1.1993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9592316537156745,
+          "primary": {
+            "score": 0.9478884719549898,
+            "person": 0.9688324884451395,
+            "vehicle": 0.9269444554648401,
+            "modelOcclusionLoss": 0.04752850072216946,
+            "cropLoss": 0.004583027322840942,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -2.0,
+            3.1
+          ],
+          "yawRightDeg": -2.5,
+          "pitchDownDeg": 13.5,
+          "target": [
+            -0.02343264838403203,
+            9.988578658982293,
+            0.21905489103860765
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9589095794689861,
+          "primary": {
+            "score": 0.9463468501042505,
+            "person": 0.9698578736342943,
+            "vehicle": 0.9228358265742066,
+            "modelOcclusionLoss": 0.046983401022480276,
+            "cropLoss": 0.006669748873269444,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            3.1
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 11.5,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.6585724069156078
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.959877346242396,
+          "primary": {
+            "score": 0.9450053346080884,
+            "person": 0.9743906979890027,
+            "vehicle": 0.9156199712271741,
+            "modelOcclusionLoss": 0.04599293703201677,
+            "cropLoss": 0.009001728359894821,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            3.1
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 9.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            1.1993867161055647
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9598632327128978,
+          "primary": {
+            "score": 0.9448542385410572,
+            "person": 0.9741340164553867,
+            "vehicle": 0.9155744606267276,
+            "modelOcclusionLoss": 0.04602775259798438,
+            "cropLoss": 0.009118008860958269,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            3.1
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 13.5,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.21905489103860765
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9591518216589936,
+          "primary": {
+            "score": 0.944798125721524,
+            "person": 0.9740632982598267,
+            "vehicle": 0.9155329531832213,
+            "modelOcclusionLoss": 0.04619851157431073,
+            "cropLoss": 0.009003362704165541,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            3.1
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 12.5,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.4396640482847216
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9596202588253987,
+          "primary": {
+            "score": 0.944744147649939,
+            "person": 0.9739135268224081,
+            "vehicle": 0.9155747684774699,
+            "modelOcclusionLoss": 0.046311337172323205,
+            "cropLoss": 0.008944515177737969,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            3.1
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 13.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.3295817064932427
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.960141164594654,
+          "primary": {
+            "score": 0.944681960562495,
+            "person": 0.973841287167016,
+            "vehicle": 0.9155226339579741,
+            "modelOcclusionLoss": 0.04634888414902131,
+            "cropLoss": 0.008969155288483658,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.95
+          ],
+          "yawRightDeg": 0,
+          "pitchDownDeg": 11,
+          "target": [
+            -0.5,
+            10.0,
+            0.6174362903473787
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9591058993886813,
+          "primary": {
+            "score": 0.9444226152455102,
+            "person": 0.9719895539503864,
+            "vehicle": 0.9168556765406339,
+            "modelOcclusionLoss": 0.049240433940024766,
+            "cropLoss": 0.006336950814465143,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -1.75,
+            3.1
+          ],
+          "yawRightDeg": -2.5,
+          "pitchDownDeg": 11.5,
+          "target": [
+            -0.02343264838403203,
+            10.238578658982293,
+            0.6585724069156078
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9593243566435306,
+          "primary": {
+            "score": 0.9441651779704405,
+            "person": 0.970621559167949,
+            "vehicle": 0.9177087967729322,
+            "modelOcclusionLoss": 0.04630541846487976,
+            "cropLoss": 0.009529403564679788,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            3.1
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 5.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            2.0501360376889117
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9593110947121515,
+          "primary": {
+            "score": 0.9437916799187293,
+            "person": 0.9736768793447325,
+            "vehicle": 0.913906480492726,
+            "modelOcclusionLoss": 0.04658197120917738,
+            "cropLoss": 0.009626348872093267,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.95
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 7.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            1.4765852691651449
+          ],
+          "hfovDeg": 90.0,
+          "region": "added",
+          "screenScore": 0.9590960469863404,
+          "primary": {
+            "score": 0.9420751438187427,
+            "person": 0.9717333017031812,
+            "vehicle": 0.9124169859343043,
+            "modelOcclusionLoss": 0.04844593297886368,
+            "cropLoss": 0.00947892320239373,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": 0.5,
+          "pitchDownDeg": 12.0,
+          "target": [
+            -0.3952815740195128,
+            9.999543076770056,
+            0.2493212599597343
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9542605390220497,
+          "primary": {
+            "score": 0.9417138947665926,
+            "person": 0.9686771764901635,
+            "vehicle": 0.9147506130430216,
+            "modelOcclusionLoss": 0.05183408710671496,
+            "cropLoss": 0.00645201812669249,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": 0,
+          "pitchDownDeg": 11,
+          "target": [
+            0.0,
+            10.0,
+            0.4674362903473783
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9472128265737347,
+          "primary": {
+            "score": 0.9415615725079762,
+            "person": 0.966826817582651,
+            "vehicle": 0.9162963274333016,
+            "modelOcclusionLoss": 0.05166183990528783,
+            "cropLoss": 0.006776587586735744,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": -2.5,
+          "pitchDownDeg": 9.0,
+          "target": [
+            -0.02343264838403203,
+            9.988578658982293,
+            0.8993867161055644
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9539235632631378,
+          "primary": {
+            "score": 0.9410777289753898,
+            "person": 0.9655833926628915,
+            "vehicle": 0.9165720652878881,
+            "modelOcclusionLoss": 0.05116207519787315,
+            "cropLoss": 0.00776019582673721,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": -2.0,
+          "pitchDownDeg": 13.0,
+          "target": [
+            -0.4187939604300116,
+            9.992689924229149,
+            0.029581706493242432
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9543190004514518,
+          "primary": {
+            "score": 0.9407229803640669,
+            "person": 0.9664372185151977,
+            "vehicle": 0.9150087422129359,
+            "modelOcclusionLoss": 0.051282393482802294,
+            "cropLoss": 0.007994626153131002,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 9.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.8993867161055644
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9546755846670182,
+          "primary": {
+            "score": 0.9395329342479328,
+            "person": 0.9693399372725576,
+            "vehicle": 0.909725931223308,
+            "modelOcclusionLoss": 0.05099521537864265,
+            "cropLoss": 0.0094718503734243,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 10.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.6840762314984201
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9553109868249142,
+          "primary": {
+            "score": 0.9393882908008134,
+            "person": 0.9695404614317665,
+            "vehicle": 0.9092361201698603,
+            "modelOcclusionLoss": 0.051148099318272126,
+            "cropLoss": 0.009463609880914384,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 12.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.2493212599597343
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9558978398673074,
+          "primary": {
+            "score": 0.9393720217928463,
+            "person": 0.9690986453813524,
+            "vehicle": 0.9096453982043403,
+            "modelOcclusionLoss": 0.05115961484797833,
+            "cropLoss": 0.00946836335917514,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 13.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.029581706493242432
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9545568828233588,
+          "primary": {
+            "score": 0.9393643260957486,
+            "person": 0.9688486767647145,
+            "vehicle": 0.9098799754267827,
+            "modelOcclusionLoss": 0.05115010078327859,
+            "cropLoss": 0.009485573120972975,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 11.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.4674362903473783
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9541786342404381,
+          "primary": {
+            "score": 0.9392870061318881,
+            "person": 0.9690857600823302,
+            "vehicle": 0.909488252181446,
+            "modelOcclusionLoss": 0.05123676794652615,
+            "cropLoss": 0.00947622592158572,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -1.75,
+            2.8
+          ],
+          "yawRightDeg": -2.0,
+          "pitchDownDeg": 13.0,
+          "target": [
+            -0.4187939604300116,
+            10.242689924229149,
+            0.029581706493242432
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9544263831905089,
+          "primary": {
+            "score": 0.9390498073493143,
+            "person": 0.9679265908371895,
+            "vehicle": 0.9101730238614393,
+            "modelOcclusionLoss": 0.05028623112153118,
+            "cropLoss": 0.010663961529154529,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -1.75,
+            2.8
+          ],
+          "yawRightDeg": -2.0,
+          "pitchDownDeg": 9.0,
+          "target": [
+            -0.4187939604300116,
+            10.242689924229149,
+            0.8993867161055644
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9547651967014414,
+          "primary": {
+            "score": 0.9388337403355471,
+            "person": 0.9681484692553118,
+            "vehicle": 0.9095190114157825,
+            "modelOcclusionLoss": 0.05024712451083734,
+            "cropLoss": 0.010919135153615452,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -1.75,
+            2.8
+          ],
+          "yawRightDeg": -2.0,
+          "pitchDownDeg": 12.0,
+          "target": [
+            -0.4187939604300116,
+            10.242689924229149,
+            0.2493212599597343
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9549240593063434,
+          "primary": {
+            "score": 0.9387337102790787,
+            "person": 0.9679710736434117,
+            "vehicle": 0.9094963469147457,
+            "modelOcclusionLoss": 0.05057386811413274,
+            "cropLoss": 0.010692421606788497,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.0,
+            -1.75,
+            2.8
+          ],
+          "yawRightDeg": -2.0,
+          "pitchDownDeg": 10.0,
+          "target": [
+            -0.4187939604300116,
+            10.242689924229149,
+            0.6840762314984201
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9543624808368278,
+          "primary": {
+            "score": 0.9387199052739639,
+            "person": 0.9682682842446254,
+            "vehicle": 0.9091715263033023,
+            "modelOcclusionLoss": 0.05050081749529513,
+            "cropLoss": 0.010779277230740843,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.8
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 5.0,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            1.7501360376889117
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9554444678814877,
+          "primary": {
+            "score": 0.9385348826316339,
+            "person": 0.9682989643624228,
+            "vehicle": 0.9087708009008449,
+            "modelOcclusionLoss": 0.05160110255912913,
+            "cropLoss": 0.009864014809237355,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            0.5,
+            -1.75,
+            2.8
+          ],
+          "yawRightDeg": -2.5,
+          "pitchDownDeg": 5.0,
+          "target": [
+            -0.02343264838403203,
+            10.238578658982293,
+            1.7501360376889117
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.95398037095625,
+          "primary": {
+            "score": 0.9380812094859556,
+            "person": 0.9660387918264713,
+            "vehicle": 0.9101236271454399,
+            "modelOcclusionLoss": 0.05055136201417264,
+            "cropLoss": 0.01136742849987154,
+            "zeroSupportLoss": 0.0
+          }
+        },
+        {
+          "position": [
+            -0.5,
+            -2.0,
+            2.65
+          ],
+          "yawRightDeg": -1.5,
+          "pitchDownDeg": 10.5,
+          "target": [
+            -0.8141233796944778,
+            9.995887899706688,
+            0.4259314608215874
+          ],
+          "hfovDeg": 90.0,
+          "region": "inside",
+          "screenScore": 0.9535369449394142,
+          "primary": {
+            "score": 0.9361171914673514,
+            "person": 0.9657972799470326,
+            "vehicle": 0.9064371029876702,
+            "modelOcclusionLoss": 0.05421191330132848,
+            "cropLoss": 0.009670895231320292,
+            "zeroSupportLoss": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "coordinateFrame": "Metres [right, forward, height] relative to the reference camera; yaw positive right, pitch positive down.",
+  "search": {
+    "mountStage": "At former winner x plus -0.5/0/0.5 m clipped to historical lateral bounds; y at old y+0.25, old y, historical rear bound minus 0.25/0.50 m; height at old minus 0.15, old, historical max plus 0.15/0.30 m. Original-footprint points must be in the old XY convex hull; rear extensions project directly behind that hull.",
+    "angleStage": "Top 5 distinct mounts per region plus old position. Round the re-aim angles to 0.5 deg; yaw offsets -4/-2/0/+2/+4; pitch 5/7/9/11/13 and local pitch -1/0/+1. Keep original exact aim and re-aim seeds.",
+    "screening": "28 deterministic, evenly spaced observation indices across each full primary set. Best 12 eligible screened poses per region, best for each shortlisted mount, plus old winner go to full primary. Ranking is by class-balanced total visible fraction, not occlusion alone.",
+    "guard": "All landmarks must project inside the sensor at positive depth. Reject failing poses before scoring. Physical site access and clearance not verified.",
+    "selection": "Freeze the highest full-primary score in each region before any other evaluations. bestOfBothRegions compares the two; bestAdded always denotes a strictly expanded height and/or setback.",
+    "scope": "Same recording and estimated target geometry used throughout. Fresh grid is unused for fitting and excludes exact primary timestamps; it is not a new recording."
+  },
+  "splits": {
+    "primary": "Original stable 5 s grid plus flagged events.",
+    "fresh": "5 s grid offset +1.25 s from site stable start, no events, remove primary timestamps.",
+    "previousShift": "Original +2.5 s grid for comparability with the published check.",
+    "double": "Full primary, double pixel resolution; diagnostics only."
+  },
+  "rasterPx": {
+    "screen": [
+      256,
+      144
+    ],
+    "primary": [
+      384,
+      216
+    ],
+    "fresh": [
+      384,
+      216
+    ],
+    "previousShift": [
+      384,
+      216
+    ],
+    "double": [
+      768,
+      432
+    ]
+  }
+}
