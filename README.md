@@ -6,7 +6,7 @@
 
 [下载中文 PDF 报告](./report.pdf) · [下载计算方法说明（Word，含逐像素算例）](https://raw.githubusercontent.com/wuxiyang1996/umd-gopro-camera-placement-report/main/camera-placement-methods.docx) · [查看逐段评分与复核数据](./data/visibility-results.json) · [查看全部候选机位排名](./data/per_clip_poses.json)
 
-**第二轮位置与角度细搜。** 在首轮机位附近进一步试验小幅侧移、后退、加高和调角。四个扩大安装范围的方案在另一组取样时刻都减少了人车互挡，降幅为 0.30–0.67 个百分点。其中 011 建议优先试拍后退 2.0 米、镜头高 2.9 米、正前方下俯 8.5° 的方案。[查看朝向计算示意、四个新机位及复核结果](./pose-refinement.md)
+**第二轮位置与角度细搜。** 以减少互挡为首要目标，并要求主样本的总可见面积和出画损失不劣于首轮。四个新方案在另一组取样时刻的人车互挡损失又减少了 0.30–0.76 个百分点。011 建议优先试拍后退 1.75 米、镜头高 2.90 米、正前方下俯 11° 的方案。[查看朝向计算示意、四个新机位及复核结果](./pose-refinement.md)
 
 ## 四处机位怎么架
 
